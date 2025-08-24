@@ -1,0 +1,10 @@
+// 引入文字通用樣式的 responsive 屬性
+$utilities: map-merge(
+  $utilities,
+  (
+    "font-size": map-merge(
+      map-get($utilities, "font-size"),
+      ( responsive: true ),
+    ),
+  )
+);

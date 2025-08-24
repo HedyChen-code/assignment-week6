@@ -1,0 +1,27 @@
+/* 標籤的基本樣式 */
+// 文字樣式的基本設定
+
+// BS 沒有相關的字距設定
+body {
+  letter-spacing: 0.02em;
+}
+// 圖片不超過父容器
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+// .img 設定在 img 標籤上 ( 與 .img-fluid 功能相同 )
+// .img-fluid 設定在圖片上
+
+// a 標籤連結的樣式
+a {
+  display: inline-block;
+  color: inherit;
+}
+
+th {
+  line-height: 1.2;
+}
+
+
